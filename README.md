@@ -4,6 +4,8 @@ Rust developer on **Solana** and discretionary **macro trader** (CME FX futures)
 I build low-latency on-chain tooling and I measure before I believe:
 my liquidation engine ran in shadow mode against mainnet before risking any capital.
 
+🌐 **[lebat7.github.io](https://lebat7.github.io)**
+
 **Looking for:** a role in Web3 — Rust / Solana engineering, MEV & liquidations, or DeFi risk.
 
 #### Projects
